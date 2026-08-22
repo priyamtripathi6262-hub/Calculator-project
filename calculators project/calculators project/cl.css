@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #1f1f1f;
+}
+
+.Calculater{
+    background: #2c2c2c;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#inputBox{
+    width: 100%;
+    height: 60px;
+    margin-bottom: 10px;
+    font-size: 24px;
+    padding: 10px;
+    text-align: right;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+
+button{
+    width: 60px;
+    height: 60px;
+    margin: 5px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #3b3b3b;
+    color: white;
+}
+
+button:hover{
+    background: #555;
+}
+
+.operator{
+    background: #ff9500;
+    color: white;
+}
+
+.equalBtn{
+    background: #00c853;
+    color: white;
+}
